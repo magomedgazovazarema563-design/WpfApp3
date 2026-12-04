@@ -1,0 +1,28 @@
+﻿<Window x:Class="WpfApp3.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp3"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Button x:Name="btnCalculate" Content="Вычислить" Margin="180,291,354,89" Click="btnCalculate_Click"/>
+        <Button x:Name="btnExit" Content="Выход" Margin="506,282,36,89" Click="btnExit_Click"/>
+        <Button x:Name="btnClear" Content="Очистить" Margin="515,65,45,303" Click="btnClear_Click"/>
+        <TextBlock x:Name="txtResult" TextWrapping="Wrap" Text="TextBlock" Margin="198,23,304,217"/>
+        <TextBox x:Name="txtMatch1" TextWrapping="Wrap" Text="TextBox" Width="120" Margin="33,30,647,303" RenderTransformOrigin="0.5,0.5">
+            <TextBox.RenderTransform>
+                <TransformGroup>
+                    <ScaleTransform ScaleY="1"/>
+                    <SkewTransform/>
+                    <RotateTransform/>
+                    <TranslateTransform/>
+                </TransformGroup>
+            </TextBox.RenderTransform>
+        </TextBox>
+        <TextBox x:Name="txtMatch2" TextWrapping="Wrap" Text="TextBox" Width="120" Margin="33,157,647,157"/>
+        <TextBox x:Name="txtMatch3" TextWrapping="Wrap" Text="TextBox" Width="120" Margin="33,291,647,23"/>
+
+    </Grid>
+</Window>
